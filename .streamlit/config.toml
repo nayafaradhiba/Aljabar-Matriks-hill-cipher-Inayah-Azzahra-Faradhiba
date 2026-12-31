@@ -1,0 +1,24 @@
+[theme]
+base = "light"
+primaryColor = "#7A4F9A"
+backgroundColor = "#FFFCF7"
+secondaryBackgroundColor = "#F3ECFA"
+textColor = "#3A2E48"
+borderColor = "#D9CBE6"
+codeTextColor = "#3A2E48"
+codeBackgroundColor = "#FFF1B8"
+dataframeHeaderBackgroundColor = "#E6DAF5"
+greenBackgroundColor = "#D3F2DF"
+greenTextColor = "#1D5A3A"
+redBackgroundColor = "#FFD9DD"
+redTextColor = "#8C2436"
+yellowBackgroundColor = "#FFE7C7"
+yellowTextColor = "#6E4300"
+blueBackgroundColor = "#D8EBFB"
+blueTextColor = "#1F4A70"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
