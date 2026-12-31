@@ -1,0 +1,13 @@
+no,kasus,proses,masukan,a,b,c,d,acuan
+1,Jumlah byte ganjil,enkripsi,"Hai, 26",4,1,3,2,ģļÐĵ²ÄØ¢
+2,Jumlah byte genap,enkripsi,Matriks 2x2!,4,1,3,2,ķ©B@ďđìĻ@ĨéØ
+3,Dekripsi,dekripsi,ģļÐĵ²ÄØ¢,4,1,3,2,"Hai, 26"
+4,Kunci lain yang valid,enkripsi,Aljabar,3,3,2,5,ćŀa¹I©Vä
+5,Karakter di luar ASCII,enkripsi,é,4,1,3,2,µĽ
+6,"Kunci singular, det = 0",enkripsi,"Hai, 26",2,4,1,2,DITOLAK
+7,"det = 10, gcd = 2",enkripsi,"Hai, 26",4,2,1,3,DITOLAK
+8,Teks kosong,enkripsi,,4,1,3,2,DITOLAK
+9,Cipherteks tidak lengkap,dekripsi,ģļÐ,4,1,3,2,DITOLAK
+10,Simbol di luar tabel,dekripsi,€Ð,4,1,3,2,DITOLAK
+11,Cipherteks memuat spasi,enkripsi,nhrenhre,4,1,3,2," Ě-  Ě- "
+12,Dekripsi cipherteks yang memuat spasi,dekripsi," Ě-  Ě- ",4,1,3,2,nhrenhre
